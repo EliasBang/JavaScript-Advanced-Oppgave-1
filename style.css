@@ -1,0 +1,49 @@
+* {
+  box-sizing: border-box;
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+a {
+  text-decoration: none;
+}
+
+body {
+  background-color: green;
+  background-image: url("images/grass-field.jpg");
+  display: flex;
+  justify-content: center;
+}
+
+main {
+  background-color: grey;
+  height: 100svh;
+  width: 50%;
+  outline: solid 3px whitesmoke;
+  outline-offset: -10px;
+  position: relative;
+}
+
+.parking-lot {
+  width: 95px;
+  height: 50px;
+  position: absolute;
+  top: 2.5%;
+  left: 2.5%;
+  background-color: grey;
+  outline: 3px dashed whitesmoke;
+}
+
+#player-car {
+  position: absolute;
+  top: 1%;
+  left: 6%;
+  rotate: 90deg;
+}
+
+#player-car img {
+  max-height: 70px;
+  max-width: 70px;
+}
